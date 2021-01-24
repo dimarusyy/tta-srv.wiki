@@ -34,5 +34,9 @@ The goal could be achieved by installing special software (Agent) that allows em
 * Delivering reports during some time-frame requires connection of Agent to Backend Service
 
 # Architectural Design
+## Components
+![Components](https://github.com/dimarusyy/tta-srv/blob/master/docs/components.jpg)
+
 ## Agent 
+![Sequence Diagram](https://github.com/dimarusyy/tta-srv/blob/master/docs/AS%20-%20sequience.jpg)
 
