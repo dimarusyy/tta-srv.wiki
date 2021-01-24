@@ -40,6 +40,7 @@ The general component design includes 3main parts:
 * Backend Service - the high-availability service providing functionality for managing tasks, users and time-tracking
 * DB - database
 ![Components](https://github.com/dimarusyy/tta-srv/blob/master/docs/components.jpg)
+![Use-case Diagram](https://github.com/dimarusyy/tta-srv/blob/master/docs/AS%20-%20use-case.jpg)
 
 ## Agent 
 ### Requirements
@@ -50,6 +51,7 @@ The general component design includes 3main parts:
 * Auto-updating
 * Offline-mode
 
+### Start/Stop monitoring
+A simple flow to start/stop time-tracking activity (missing authorization):
 ![Sequence Diagram](https://github.com/dimarusyy/tta-srv/blob/master/docs/AS%20-%20sequience.jpg)
-![Use-case Diagram](https://github.com/dimarusyy/tta-srv/blob/master/docs/AS%20-%20use-case.jpg)
 
