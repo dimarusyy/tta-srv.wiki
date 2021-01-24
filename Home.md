@@ -35,9 +35,21 @@ The goal could be achieved by installing special software (Agent) that allows em
 
 # Architectural Design
 ## Components
+The general component design includes 3main parts:
+* Agent Service - the application that is installed on a laptop or workstation of employee
+* Backend Service - the high-availability service providing functionality for managing tasks, users and time-tracking
+* DB - database
 ![Components](https://github.com/dimarusyy/tta-srv/blob/master/docs/components.jpg)
 
 ## Agent 
+### Requirements
+* Agent Service should be running as a standalone service on employee machine
+* Allow system service manager to start/stop Agent Service
+* Monitor user activity in timeframe when time tracking activity is started
+* Report/persist user activity depending on connection state to Backend Service
+* Auto-updating
+* Offline-mode
+
 ![Sequence Diagram](https://github.com/dimarusyy/tta-srv/blob/master/docs/AS%20-%20sequience.jpg)
 ![Use-case Diagram](https://github.com/dimarusyy/tta-srv/blob/master/docs/AS%20-%20use-case.jpg)
 
