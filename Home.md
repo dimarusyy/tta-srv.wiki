@@ -1,4 +1,4 @@
-#General Information
+# General Information
 ## Motivation
 Many people are cooperating with customers and do some job for them as a contactors.
 The job itself is formalized as a list of tasks people are doing bases on some requirements and constraints.
