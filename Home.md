@@ -17,10 +17,12 @@ guarantees for customer task is not being cheated by an employee.
 The goal could be achieved by installing special software (Agent) that allows employee to report time being spent for specific task and reporting this time to a server (Backend Service) periodically.
 
 ## Requirements
+* allow customer to create/assign tasks for employee 
+* specify constraint for task (working hours, task duration, etc)
 * allow user to start/stop time tracking activity
 * gather user activity (mouse moves, keyboard, etc)
 * stop tracking activity if idle
-* task constraints support (working hours, task duration, etc)
+* deliver user activity to Backend Service
 * work in offline mode
 
 ## Supported OS
@@ -31,8 +33,6 @@ The goal could be achieved by installing special software (Agent) that allows em
 ## Limitations
 * Delivering reports during some time-frame requires connection of Agent to Backend Service
 
-# Architectural Desing
+# Architectural Design
 ## Agent 
-###Requirements
-* Agent software should be installed and running as a persistent service on employee workstation
-* 
+
