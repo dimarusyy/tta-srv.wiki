@@ -6,7 +6,7 @@ The job itself is formalized as a list of tasks people are doing bases on some r
 For example, technical writer does translations of texts during workday and each translation is a task that is completed and should be accepted by customer and paid.
 
 We are going to allow people, working on contract basics to report their time they spent for completing a task; and the same time we want to give 
-guarantees for customer task is not being cheated by an employee.
+guarantees for customer task is not being cheated or compromised.
 
 ## Roles
 * employee - a person that is doing a job for customer
