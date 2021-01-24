@@ -1,9 +1,12 @@
 #General Information
 ## Motivation
 Many people are cooperating with customers and do some job for them as a contactors.
-The job itself is formalized as a list of tasks people are doing base don some requirements and constratints.
+The job itself is formalized as a list of tasks people are doing base on some requirements and constraints.
+
 For example, technical writer do multiple translations of texts during workday and each translation is a task that is completed and should be accepted by customer and paid.
-We are going to allow people, working on contract basics to report their time they spent for completing a task; and the same time we want to give guarantees for customer task is not being cheated by an employee.
+
+We are going to allow people, working on contract basics to report their time they spent for completing a task; and the same time we want to give 
+guarantees for customer task is not being cheated by an employee.
 
 ## Roles
 * employee - a person that is doing a job for customer
